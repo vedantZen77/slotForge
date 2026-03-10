@@ -1,0 +1,19 @@
+{
+  "name": "slotforge",
+  "version": "1.0.0",
+  "description": "MCP-powered slot game config analyzer",
+  "type": "module",
+  "scripts": {
+    "analyze": "tsx src/core/index.ts",
+    "analyze:all": "tsx src/core/index.ts ./configs/game1 ./configs/game2 ./configs/game3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  }
+}
